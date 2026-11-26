@@ -1,5 +1,95 @@
 [
   {
+    "id": 155,
+    "name": "The Witcher 3: Wild Hunt",
+    "year": 2015,
+    "developer": "CD Projekt RED",
+    "description": "RPG and sequel to The Witcher 2 (2011), The Witcher 3 follows witcher Geralt of Rivia as he seeks out his former lover and his young subject while intermingling with the political workings of the wartorn Northern Kingdoms. Geralt has to fight monsters and deal with people of all sorts in order to solve complex problems and settle contentious disputes, each ranging from the personal to the world-changing.",
+    "website": "http://witcher.wikia.com/wiki/The_Witcher_3:_Wild_Hunt",
+    "game_engines": ["REDengine"],
+    "player_modes": ["Single player"],
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "pov": ["Third person"],
+    "genres": ["Role-playing (RPG)", "Adventure"],
+    "themes": ["Action", "Fantasy", "Open world"],
+    "keywords": [
+      "bloody",
+      "medieval",
+      "dark fantasy",
+      "elves",
+      "horse",
+      "chicken",
+      "horse racing",
+      "action-adventure",
+      "fairy",
+      "achievements",
+      "princess",
+      "dwarves",
+      "sequel",
+      "good vs evil",
+      "sword & sorcery",
+      "alchemy",
+      "dualshock 4 support for pc",
+      "voice acting",
+      "language selection",
+      "mind control",
+      "human",
+      "xbox one x enhanced",
+      "ea app",
+      "profanity",
+      "corpse",
+      "saving the world",
+      "side quests",
+      "downloadable content",
+      "questing",
+      "difficulty level",
+      "wilhelm scream",
+      "d.i.c.e. awards 2016",
+      "bread",
+      "game developers choice awards 2016",
+      "day one patch",
+      "fire manipulation",
+      "blacksmith",
+      "gnome",
+      "censored version",
+      "goose",
+      "creature compendium",
+      "slip cover packaging",
+      "the game awards 2014",
+      "4k ultra hd",
+      "the game awards - world premiere",
+      "cloud gaming"
+    ],
+    "img": "tw3",
+    "playtime": 623514,
+    "rating": 93
+  },
+  {
+    "id": 154,
+    "name": "SiN Episodes: Emergence",
+    "year": 2006,
+    "developer": "Ritual Entertainment",
+    "description": "You are John Blade, commander of HardCorps, an elite security force dedicated to protecting the people of Freeport City. Four years have passed since your first battle with Elexis Sinclaire, a beautiful, brilliant, and ruthless scientist who is out to remake humanity according to her own twisted vision. The law has failed to bring Elexis and her multi-billion dollar empire, SiNTEK, to justice, so Blade is determined to take matters into his own hands. Joining Blade on his mission are JC - a hacker with a secret to keep - and Jessica Cannon, a fiery rookie who can find her way into any secure facility.\n\nEnter the living, breathing world of Freeport City, a futuristic collision of New York, San Francisco and Tokyo. As Freeport continues to suffer from mutant attacks, you must now bring down Sinclaire before she can set her deadly plan in motion and alter the shape of humanity forever.\n\nSiN Episodes: Emergence launches the new era of episodic gaming. A first person shooter powered by Valve's award-winning Source technology, SiN Episodes offers unprecedented interactivity, an engrossing story, and a revolutionary dynamic difficulty system that provides a custom experience based on your skill level and play style.\n\nIntense Combat: Face off against ruthless enemies, like jetpack soldiers and mutants that evolve as you fight them. Witness enemies that adapt to your actions and truly work as a team, as they cover each other and help fallen comrades to get back on their feet.Outsmart your opponents by using your surroundings to your advantage as you set up traps using lethal elements of the environment. Location-based damage rewards accuracy while melee combat moves enable you to get up-close and personal.\n\nUnprecedented Interactivity: Blast your way through highly interactive environments powered by an enhanced version of the Source engine. Characters dynamically react to what you're looking at and the environment. Target and shoot off specific vehicle parts and literally blow cars to pieces. Experience the next level of vehicle combat with a flexible positioning system enabling you to move around the interior with an unprecedented degree of freedom, allowing you to pick the ideal position to attack that enemy position up ahead.\n\nPersonal Challenge System: Driven by one of the most elaborate statistics systems ever created, SiN Episodes will constantly adapt to your playing style and offers a challenge that is custom-tailored to your skill level.\n\nEpisodic Delivery: Buy as little or as much of the game as you want, with each installment offering 3 - 6 hours of action-packed gameplay. But tread lightly, as the choices you make may influence future episodes in unforeseen ways.",
+    "website": "https://store.steampowered.com/app/1300",
+    "game_engines": [],
+    "player_modes": ["Single player"],
+    "platforms": ["PC (Microsoft Windows)"],
+    "pov": ["First person"],
+    "genres": ["Shooter"],
+    "themes": ["Action", "Science fiction"],
+    "keywords": [],
+    "img": "see",
+    "playtime": 20060,
+    "rating": 72
+  },
+  {
     "id": 153,
     "name": "Beyond Good & Evil",
     "year": 2003,
@@ -1460,7 +1550,6 @@
       "sexual themes"
     ],
     "img": "bta1",
-    "playtime": 0,
     "rating": 82
   },
   {
@@ -1537,7 +1626,6 @@
       "male protagonist"
     ],
     "img": "acs",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -1563,7 +1651,6 @@
     "themes": ["Action", "Survival", "Historical", "Stealth", "Mystery"],
     "keywords": ["action-adventure", "mexico", "lara croft"],
     "img": "sottr",
-    "playtime": 0,
     "rating": 77
   },
   {
@@ -1633,7 +1720,6 @@
       "auto runner"
     ],
     "img": "acu",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -1681,7 +1767,6 @@
       "metafiction"
     ],
     "img": "ddlc",
-    "playtime": 0,
     "rating": 82
   },
   {
@@ -1711,7 +1796,6 @@
     "themes": ["Action", "Sandbox", "Open world"],
     "keywords": ["level editor", "time attack", "games with gold"],
     "img": "tmt",
-    "playtime": 0,
     "rating": 78
   },
   {
@@ -1729,7 +1813,6 @@
     "themes": ["Erotic"],
     "keywords": ["nudity", "sexual content"],
     "img": "oa",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -1768,7 +1851,6 @@
       "Student Protagonist"
     ],
     "img": "hsgvn",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -1807,7 +1889,6 @@
       "pregnancy"
     ],
     "img": "llbd",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -1871,7 +1952,6 @@
       "psvita"
     ],
     "img": "ssv",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -1897,7 +1977,6 @@
     "themes": ["Action", "Survival", "Stealth"],
     "keywords": [],
     "img": "mll",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -1931,7 +2010,6 @@
     ],
     "keywords": ["russia", "social issues"],
     "img": "m2033",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -1982,7 +2060,6 @@
       "pax 2008"
     ],
     "img": "va",
-    "playtime": 0,
     "rating": 47
   },
   {
@@ -2145,7 +2222,6 @@
       "male protagonist"
     ],
     "img": "fc2",
-    "playtime": 0,
     "rating": 72
   },
   {
@@ -2208,7 +2284,6 @@
       "pax prime 2011"
     ],
     "img": "me3",
-    "playtime": 0,
     "rating": 85
   },
   {
@@ -2437,7 +2512,6 @@
       "political"
     ],
     "img": "me2",
-    "playtime": 0,
     "rating": 91
   },
   {
@@ -2475,7 +2549,6 @@
       "blamed for real life murders"
     ],
     "img": "me1",
-    "playtime": 0,
     "rating": 86
   },
   {
@@ -2524,7 +2597,6 @@
       "e3 2009"
     ],
     "img": "v",
-    "playtime": 0,
     "rating": 37
   },
   {
@@ -2554,7 +2626,6 @@
       "xbox one backwards compatibility"
     ],
     "img": "bk",
-    "playtime": 0,
     "rating": 63
   },
   {
@@ -2615,7 +2686,6 @@
       "interior design"
     ],
     "img": "mm",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -2647,7 +2717,6 @@
       "time attack"
     ],
     "img": "ss",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -2797,7 +2866,6 @@
       "male protagonist"
     ],
     "img": "dehr",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -2822,7 +2890,6 @@
     "themes": ["Action", "Stealth", "Warfare"],
     "keywords": ["xbox one backwards compatibility"],
     "img": "scc",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -2951,7 +3018,6 @@
       "male protagonist"
     ],
     "img": "scda",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -3058,7 +3124,6 @@
       "male protagonist"
     ],
     "img": "scct",
-    "playtime": 0,
     "rating": 84
   },
   {
@@ -3157,7 +3222,6 @@
       "male protagonist"
     ],
     "img": "ts",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -3186,7 +3250,6 @@
       "off-road racing"
     ],
     "img": "nfspb",
-    "playtime": 0,
     "rating": 62
   },
   {
@@ -3246,7 +3309,6 @@
       "gamescom 2010"
     ],
     "img": "nfshp",
-    "playtime": 0,
     "rating": 78
   },
   {
@@ -3307,7 +3369,6 @@
       "tokyo game show 2011"
     ],
     "img": "bot",
-    "playtime": 0,
     "rating": 62
   },
   {
@@ -3325,7 +3386,6 @@
     "themes": [],
     "keywords": [],
     "img": "sg",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -3413,7 +3473,6 @@
       "auto runner"
     ],
     "img": "rm",
-    "playtime": 0,
     "rating": 72
   },
   {
@@ -3538,7 +3597,6 @@
       "male protagonist"
     ],
     "img": "sotl",
-    "playtime": 0,
     "rating": 82
   },
   {
@@ -3594,7 +3652,6 @@
       "weapons"
     ],
     "img": "fcp",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -3695,7 +3752,6 @@
       "male protagonist"
     ],
     "img": "fc4",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -3811,7 +3867,6 @@
       "disguise as npc"
     ],
     "img": "wd",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -3884,7 +3939,6 @@
       "4k ultra hd"
     ],
     "img": "rottr",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -4084,7 +4138,6 @@
       "male protagonist"
     ],
     "img": "sriv",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -4244,7 +4297,6 @@
       "e3 2010"
     ],
     "img": "srtt",
-    "playtime": 0,
     "rating": 78
   },
   {
@@ -4477,7 +4529,6 @@
       "cloud gaming"
     ],
     "img": "gtav",
-    "playtime": 0,
     "rating": 89
   },
   {
@@ -4650,7 +4701,6 @@
       "the game awards - world premiere"
     ],
     "img": "mgsv",
-    "playtime": 0,
     "rating": 85
   },
   {
@@ -4811,7 +4861,6 @@
       "e3 2011"
     ],
     "img": "tr",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -4940,7 +4989,6 @@
       "suggestive themes"
     ],
     "img": "mp3",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -4999,7 +5047,6 @@
       "persistent world"
     ],
     "img": "sd",
-    "playtime": 0,
     "rating": 80
   },
   {
@@ -5022,7 +5069,6 @@
     "themes": ["Action", "Fantasy"],
     "keywords": ["martial arts"],
     "img": "mk9",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -5056,7 +5102,6 @@
       "eb games expo australia"
     ],
     "img": "nfstr",
-    "playtime": 0,
     "rating": 68
   },
   {
@@ -5118,7 +5163,6 @@
       "d.i.c.e. awards 2013"
     ],
     "img": "nfsmw2",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -5289,7 +5333,6 @@
       "male protagonist"
     ],
     "img": "m2",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -5358,7 +5401,6 @@
       "you play as the villain"
     ],
     "img": "gta4",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -5405,7 +5447,6 @@
       "you can pet the dog"
     ],
     "img": "acr",
-    "playtime": 0,
     "rating": 72
   },
   {
@@ -5557,7 +5598,6 @@
       "cloud gaming"
     ],
     "img": "ac4",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -5639,7 +5679,6 @@
       "you can pet the dog"
     ],
     "img": "ac3l",
-    "playtime": 0,
     "rating": 60
   },
   {
@@ -5703,7 +5742,6 @@
       "online multiplayer achievements"
     ],
     "img": "ac3",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -5762,7 +5800,6 @@
       "in-app purchases"
     ],
     "img": "acrev",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -5874,7 +5911,6 @@
       "male protagonist"
     ],
     "img": "acbro",
-    "playtime": 0,
     "rating": 82
   },
   {
@@ -6069,7 +6105,6 @@
       "auto runner"
     ],
     "img": "ac2",
-    "playtime": 0,
     "rating": 86
   },
   {
@@ -6132,7 +6167,6 @@
       "lgbtq+"
     ],
     "img": "ac1",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -6166,7 +6200,6 @@
       "tokyo game show 2012"
     ],
     "img": "hmabs",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -6274,7 +6307,6 @@
       "cloud gaming"
     ],
     "img": "fc3",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -6319,7 +6351,6 @@
       "bafta games award"
     ],
     "img": "g2",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -6483,7 +6514,6 @@
       "political"
     ],
     "img": "codmw3",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -6676,7 +6706,6 @@
       "e-sports"
     ],
     "img": "codbo1",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -6724,7 +6753,6 @@
       "political"
     ],
     "img": "codmw2",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -6937,7 +6965,6 @@
       "e-sports"
     ],
     "img": "cod4mw",
-    "playtime": 0,
     "rating": 84
   },
   {
@@ -7059,7 +7086,6 @@
       "male protagonist"
     ],
     "img": "jc2",
-    "playtime": 0,
     "rating": 77
   },
   {
@@ -7150,7 +7176,6 @@
       "securom"
     ],
     "img": "tru",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -7226,7 +7251,6 @@
       "grip mechanic"
     ],
     "img": "tra",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -7300,7 +7324,6 @@
       "securom"
     ],
     "img": "trl",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -7318,7 +7341,6 @@
     "themes": ["Action", "Science fiction"],
     "keywords": [],
     "img": "xmow",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -7360,7 +7382,6 @@
     ],
     "keywords": ["60 fps on consoles"],
     "img": "mc",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -7414,7 +7435,6 @@
       "viral achievement"
     ],
     "img": "nfsc",
-    "playtime": 0,
     "rating": 72
   },
   {
@@ -7508,7 +7528,6 @@
       "e3 2005"
     ],
     "img": "jc",
-    "playtime": 0,
     "rating": 63
   },
   {
@@ -7543,7 +7562,6 @@
       "e3 2004"
     ],
     "img": "zt2",
-    "playtime": 0,
     "rating": 65
   },
   {
@@ -7614,7 +7632,6 @@
       "roaming the countryside"
     ],
     "img": "tod",
-    "playtime": 0,
     "rating": 69
   },
   {
@@ -7730,7 +7747,6 @@
       "male protagonist"
     ],
     "img": "cod3",
-    "playtime": 0,
     "rating": 70
   },
   {
@@ -7853,7 +7869,6 @@
       "male protagonist"
     ],
     "img": "cod2",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -7957,7 +7972,6 @@
       "male protagonist"
     ],
     "img": "cod",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -8003,7 +8017,6 @@
       "super soldier"
     ],
     "img": "tih",
-    "playtime": 0,
     "rating": 61
   },
   {
@@ -8021,7 +8034,6 @@
     "themes": ["Action", "Science fiction"],
     "keywords": [],
     "img": "fc",
-    "playtime": 0,
     "rating": 78
   },
   {
@@ -8055,7 +8067,6 @@
       "surprising character switches"
     ],
     "img": "mp2",
-    "playtime": 0,
     "rating": 86
   },
   {
@@ -8171,7 +8182,6 @@
       "dynamic narrative"
     ],
     "img": "mp",
-    "playtime": 0,
     "rating": 85
   },
   {
@@ -8288,7 +8298,6 @@
       "securom"
     ],
     "img": "hm4bm",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -8306,7 +8315,6 @@
     "themes": ["Action", "Stealth"],
     "keywords": ["assassin"],
     "img": "hm3c",
-    "playtime": 0,
     "rating": 77
   },
   {
@@ -8369,7 +8377,6 @@
       "e3 2002"
     ],
     "img": "hm2sa",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -8387,7 +8394,6 @@
     "themes": ["Action", "Stealth"],
     "keywords": ["assassin"],
     "img": "hm",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -8419,7 +8425,6 @@
       "e3 2008"
     ],
     "img": "fror",
-    "playtime": 0,
     "rating": 50
   },
   {
@@ -8462,7 +8467,6 @@
       "physics manipulation"
     ],
     "img": "abs",
-    "playtime": 0,
     "rating": 77
   },
   {
@@ -8487,7 +8491,6 @@
     "themes": [],
     "keywords": ["casual"],
     "img": "bp",
-    "playtime": 0,
     "rating": 67
   },
   {
@@ -8512,7 +8515,6 @@
       "pig"
     ],
     "img": "abr",
-    "playtime": 0,
     "rating": 63
   },
   {
@@ -8530,7 +8532,6 @@
     "themes": ["Action", "Open world"],
     "keywords": ["motorcycle", "motocross", "racing"],
     "img": "jmc",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -8556,7 +8557,6 @@
       "camera shift"
     ],
     "img": "igi2",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -8587,7 +8587,6 @@
       "infinite spawn"
     ],
     "img": "igi",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -8677,7 +8676,6 @@
       "male protagonist"
     ],
     "img": "poptt",
-    "playtime": 0,
     "rating": 80
   },
   {
@@ -8763,7 +8761,6 @@
       "male protagonist"
     ],
     "img": "popww",
-    "playtime": 0,
     "rating": 82
   },
   {
@@ -8829,7 +8826,6 @@
       "interactive achievement awards 2006"
     ],
     "img": "nfsmw",
-    "playtime": 0,
     "rating": 84
   },
   {
@@ -8881,7 +8877,6 @@
       "xbox 360 backwards compatibility"
     ],
     "img": "nfsug2",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -8925,7 +8920,6 @@
       "interactive achievement awards 2004"
     ],
     "img": "nfsug",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -8982,7 +8976,6 @@
       "male protagonist"
     ],
     "img": "ff",
-    "playtime": 0,
     "rating": 78
   },
   {
@@ -9090,7 +9083,6 @@
       "you play as the villain"
     ],
     "img": "gtasa",
-    "playtime": 0,
     "rating": 90
   },
   {
@@ -9191,7 +9183,6 @@
       "male protagonist"
     ],
     "img": "gtavc",
-    "playtime": 0,
     "rating": 87
   },
   {
@@ -9253,7 +9244,6 @@
       "game developers choice awards 2002"
     ],
     "img": "gta3",
-    "playtime": 0,
     "rating": 85
   },
   {
@@ -9285,7 +9275,6 @@
       "lgbtq+"
     ],
     "img": "hpcs",
-    "playtime": 0,
     "rating": 73
   },
   {
@@ -9333,7 +9322,6 @@
       "achievement hitching"
     ],
     "img": "mcm2",
-    "playtime": 0,
     "rating": 74
   },
   {
@@ -9351,7 +9339,6 @@
     "themes": [],
     "keywords": [],
     "img": "nfs2",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -9369,7 +9356,6 @@
     "themes": ["Action"],
     "keywords": ["bootleg", "unlicensed game"],
     "img": "mk4",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -9393,7 +9379,6 @@
       "wheelman"
     ],
     "img": "mtm2",
-    "playtime": 0,
     "rating": 65
   },
   {
@@ -9418,7 +9403,6 @@
       "wheelman"
     ],
     "img": "mtm",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -9532,7 +9516,6 @@
       "playstation underground"
     ],
     "img": "tr3",
-    "playtime": 0,
     "rating": 77
   },
   {
@@ -9640,7 +9623,6 @@
       "playstation underground"
     ],
     "img": "tr2",
-    "playtime": 0,
     "rating": 80
   },
   {
@@ -9836,7 +9818,6 @@
       "playstation underground"
     ],
     "img": "tr1",
-    "playtime": 0,
     "rating": 80
   },
   {
@@ -9859,7 +9840,6 @@
     "themes": ["Action", "Science fiction"],
     "keywords": ["movie games", "superhero", "comic book", "spider-man"],
     "img": "sm",
-    "playtime": 0,
     "rating": 67
   },
   {
@@ -9882,7 +9862,6 @@
     "themes": ["Action"],
     "keywords": ["vehicular combat", "combat"],
     "img": "rr",
-    "playtime": 0,
     "rating": 80
   },
   {
@@ -9925,7 +9904,6 @@
       "xbox 360 backwards compatibility"
     ],
     "img": "c2",
-    "playtime": 0,
     "rating": 86
   },
   {
@@ -9965,7 +9943,6 @@
       "retroachievements"
     ],
     "img": "dt",
-    "playtime": 0,
     "rating": 69
   },
   {
@@ -9989,7 +9966,6 @@
     "themes": ["Action"],
     "keywords": ["compilation", "hercules", "film", "emulation"],
     "img": "dh",
-    "playtime": 0,
     "rating": 75
   },
   {
@@ -10044,7 +10020,6 @@
       "player's choice"
     ],
     "img": "dlk",
-    "playtime": 0,
     "rating": 76
   },
   {
@@ -10101,7 +10076,6 @@
       "player's choice"
     ],
     "img": "da",
-    "playtime": 0,
     "rating": 81
   },
   {
@@ -10139,7 +10113,6 @@
       "zoom platform"
     ],
     "img": "as",
-    "playtime": 0,
     "rating": 71
   },
   {
@@ -10181,7 +10154,6 @@
       "e3 1996"
     ],
     "img": "vc2",
-    "playtime": 0,
     "rating": 72
   },
   {
@@ -10220,7 +10192,6 @@
       "nintendo gateway system"
     ],
     "img": "mmx",
-    "playtime": 0,
     "rating": 85
   },
   {
@@ -10262,7 +10233,6 @@
       "male protagonist"
     ],
     "img": "ddrr",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -10299,7 +10269,6 @@
       "male protagonist"
     ],
     "img": "ddhm",
-    "playtime": 0,
     "rating": 83
   },
   {
@@ -10326,7 +10295,6 @@
       "male protagonist"
     ],
     "img": "dd",
-    "playtime": 0,
     "rating": 59
   },
   {
@@ -10350,7 +10318,6 @@
     "themes": ["Action", "Fantasy", "Historical"],
     "keywords": ["action-adventure", "digital distribution"],
     "img": "pop2",
-    "playtime": 0,
     "rating": 70
   },
   {
@@ -10368,7 +10335,6 @@
     "themes": ["Action"],
     "keywords": [],
     "img": "pop1",
-    "playtime": 0,
     "rating": 79
   },
   {
@@ -10391,7 +10357,6 @@
       "male protagonist"
     ],
     "img": "mpockets",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -10419,7 +10384,6 @@
       "male protagonist"
     ],
     "img": "x",
-    "playtime": 0,
     "rating": 0
   },
   {
@@ -10437,7 +10401,6 @@
     "themes": [],
     "keywords": [],
     "img": "or",
-    "playtime": 0,
     "rating": 0
   }
 ]
