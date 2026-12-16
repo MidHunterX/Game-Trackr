@@ -1,6 +1,6 @@
 [
   {
-    "id": 157,
+    "id": 158,
     "name": "NieR: Automata",
     "year": 2019,
     "developer": "PlatinumGames",
@@ -24,7 +24,7 @@
     "rating": 86
   },
   {
-    "id": 156,
+    "id": 157,
     "name": "Life Is Strange",
     "year": 2015,
     "developer": "DON'T NOD",
@@ -98,7 +98,7 @@
     "rating": 82
   },
   {
-    "id": 155,
+    "id": 156,
     "name": "The Witcher 3: Wild Hunt",
     "year": 2015,
     "developer": "CD Projekt RED",
@@ -170,7 +170,7 @@
     "rating": 93
   },
   {
-    "id": 154,
+    "id": 155,
     "name": "SiN Episodes: Emergence",
     "year": 2006,
     "developer": "Ritual Entertainment",
@@ -188,7 +188,7 @@
     "rating": 72
   },
   {
-    "id": 153,
+    "id": 154,
     "name": "Beyond Good & Evil",
     "year": 2003,
     "developer": "Ubisoft Montpellier",
@@ -274,6 +274,37 @@
     "img": "bge",
     "playtime": 61691,
     "rating": 85
+  },
+  {
+    "id": 153,
+    "name": "Slay the Princess",
+    "year": 2023,
+    "developer": "Black Tabby Games",
+    "description": "You're here to slay the princess. Don't believe her lies.\n\nSlay the Princess is a choice-driven psychological horror visual novel with dramatic branching, light RPG elements, and hand-penciled art.",
+    "website": "https://bsky.app/profile/blacktabbygames.com",
+    "game_engines": ["Ren'Py Visual Novel Engine"],
+    "player_modes": ["Single player"],
+    "platforms": ["Linux", "PC (Microsoft Windows)", "Mac"],
+    "pov": ["First person", "Text"],
+    "genres": [
+      "Point-and-click",
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie",
+      "Visual Novel"
+    ],
+    "themes": ["Horror", "Thriller", "Comedy", "Drama", "Mystery", "Romance"],
+    "keywords": [
+      "choices matter",
+      "branching paths",
+      "narrative adventure",
+      "early branching plot",
+      "multi-selection choices",
+      "dynamic narrative"
+    ],
+    "img": "stp",
+    "playtime": 40732,
+    "rating": 75
   },
   {
     "id": 152,
@@ -1439,7 +1470,7 @@
       "censored version"
     ],
     "img": "h",
-    "playtime": 4830,
+    "playtime": 48476,
     "rating": 46
   },
   {
