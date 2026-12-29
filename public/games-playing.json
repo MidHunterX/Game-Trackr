@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Blue Archive",
+    "year": 2021,
+    "developer": "Nexon Games",
+    "description": "Blue Archive is a new RPG developed by NAT Games, a subsidiary of Nexon Korea, and published and operated by Yostar. In the game, players will guide various students to solve the events in the city in the Japanese animation style and create a character collection RPG with next-generation graphics and strategic elements.",
+    "website": "https://store.steampowered.com/app/3557620",
+    "game_engines": ["Unity"],
+    "player_modes": ["Single player", "Multiplayer"],
+    "platforms": ["Android", "PC (Microsoft Windows)", "iOS"],
+    "pov": ["Bird view / Isometric"],
+    "genres": ["Role-playing (RPG)", "Simulator", "Strategy", "Adventure"],
+    "themes": ["Fantasy"],
+    "keywords": ["anime", "gacha"],
+    "img": "ba",
+    "playtime": 182160,
+    "rating": 81
+  }
+]
