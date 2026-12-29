@@ -1,4 +1,8 @@
 <section id="currentlyPlaying" class="container mx-auto pt-8 px-2">
+  <div class="flex items-center gap-3">
+    <h2 class="card font-black my-8">Currently Playing</h2>
+  </div>
+
   <div class="grid grid-cols-1 lg:grid-cols-2 gap-2 md:gap-4 lg:gap-8">
     <article
       *ngFor="let game of currentlyPlaying"
@@ -31,13 +35,13 @@
       <!-- PLAYTIME -->
       <div class="relative flex flex-col items-end shrink-0 pe-1 sm:pe-3">
         <span class="text-[0.65rem] uppercase tracking-widest font-bold text-gray-200 flex items-center gap-1">
-          <span class="relative flex h-3 w-3">
+          <span class="relative flex h-2 w-2">
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-success opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-3 w-3 bg-success"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-success"></span>
           </span>
           Playing
         </span>
-        <span class="text-2xl sm:text-3xl font-black text-success tabular-nums whitespace-nowrap drop-shadow">
+        <span class="text-2xl sm:text-3xl font-black text-gray-300 tabular-nums whitespace-nowrap drop-shadow">
           {{ game.playtime | humanPlaytime }}
         </span>
       </div>
