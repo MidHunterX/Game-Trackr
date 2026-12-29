@@ -19,6 +19,35 @@
   },
   {
     "id": 2,
+    "name": "The Elder Scrolls V: Skyrim",
+    "year": 2016,
+    "developer": "Bethesda Game Studios",
+    "description": "Skyrim special edition is a remaster of the classic from 2011. Now with upgraded visuals.\nSkyrim reimagines and revolutionises the open-world fantasy epic, bringing to life a complete virtual world open for you to explore any way you choose.",
+    "website": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+    "game_engines": ["Creation Engine"],
+    "player_modes": ["Single player"],
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 4",
+      "Xbox One",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "pov": ["First person", "Third person"],
+    "genres": ["Role-playing (RPG)", "Adventure"],
+    "themes": ["Action", "Fantasy", "Historical", "Sandbox", "Open world"],
+    "keywords": [
+      "exploration",
+      "xbox one x enhanced",
+      "mod support",
+      "4k ultra hd"
+    ],
+    "img": "tesvsse",
+    "playtime": 34881,
+    "rating": 87
+  },
+  {
+    "id": 3,
     "name": "Dohna Dohna",
     "year": 2021,
     "developer": "Alicesoft",
