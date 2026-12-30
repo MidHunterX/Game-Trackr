@@ -110,7 +110,25 @@
     "rating": 76
   },
   {
-    "id": 3,
+    "id": 4,
+    "name": "Nier Replicant ver.1.22474487139...",
+    "year": 2021,
+    "developer": "Toylogic",
+    "description": "NieR Replicant ver.1.22474487139... is an updated version of NieR Replicant, previously only released in Japan. Discover the one-of-a-kind prequel to the critically-acclaimed masterpiece NieR: Automata. Now with a modern upgrade, experience masterfully revived visuals, a fascinating storyline and more!",
+    "website": "https://twitter.com/NieRGame",
+    "game_engines": [],
+    "player_modes": ["Single player"],
+    "platforms": ["PlayStation 4", "PC (Microsoft Windows)", "Xbox One"],
+    "pov": ["Third person"],
+    "genres": ["Role-playing (RPG)", "Hack and slash/Beat 'em up", "Adventure"],
+    "themes": ["Action", "Science fiction", "Drama", "Open world"],
+    "keywords": ["multiple endings", "apocalyptic"],
+    "img": "nr",
+    "playtime": 21347,
+    "rating": 84
+  },
+  {
+    "id": 5,
     "name": "The Elder Scrolls V: Skyrim",
     "year": 2016,
     "developer": "Bethesda Game Studios",
@@ -139,7 +157,7 @@
     "rating": 87
   },
   {
-    "id": 4,
+    "id": 6,
     "name": "Dohna Dohna",
     "year": 2021,
     "developer": "Alicesoft",
