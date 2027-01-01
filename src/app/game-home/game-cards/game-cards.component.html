@@ -12,6 +12,23 @@
       role="button"
     >
       <p class="absolute text-serial text-gray-300 font-black m-2 z-10">{{ game.id }}</p>
+
+      <!-- PERSONAL THOUGHTS -->
+      <div
+        *ngIf="game.thoughts"
+        class="group/thoughts absolute top-2 right-2 z-20"
+        tabindex="0"
+        [attr.aria-label]="'Personal thoughts: ' + game.thoughts"
+        (click)="$event.stopPropagation()"
+        (keydown.enter)="$event.stopPropagation()"
+        (keydown.space)="$event.stopPropagation()"
+      >
+        <fa-icon
+          class="text-lg text-tertiary drop-shadow"
+          [icon]="faCommentDots"
+        ></fa-icon>
+      </div>
+
       <img
         class="transition duration-300 hover:scale-105"
         loading="lazy"

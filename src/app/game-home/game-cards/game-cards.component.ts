@@ -4,16 +4,20 @@ import { CommonModule } from '@angular/common'; // *ngFor
 import { GameItemInterface } from '../../gameItem.interface';
 import { GameDataService } from '../../game-data.service';
 import { NgOptimizedImage } from '@angular/common';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import { faCommentDots } from '@fortawesome/free-solid-svg-icons';
 import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-game-cards', // HTML Tag Name
   standalone: true,
-  imports: [CommonModule, NgOptimizedImage],
+  imports: [CommonModule, NgOptimizedImage, FontAwesomeModule],
   templateUrl: './game-cards.component.html',
   styleUrl: './game-cards.component.scss',
 })
 export class GameCardsComponent {
+  faCommentDots = faCommentDots;
+
   // @Input() decorator allows the parent pass data through it.
   @Input() remainingGames: GameItemInterface[] = [];
 

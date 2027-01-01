@@ -16,6 +16,7 @@ import {
   faGun,
   faEye,
   faGamepad,
+  faCommentDots,
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
@@ -36,6 +37,7 @@ export class GameDetailsComponent implements OnInit {
   faGun = faGun;
   faEye = faEye;
   faGamepad = faGamepad;
+  faCommentDots = faCommentDots;
 
   game: GameItemInterface | undefined;
   playtimeHours: number | undefined;

@@ -158,6 +158,15 @@
         <p>{{ game.description }}</p>
       </div>
 
+      <!-- PERSONAL THOUGHTS -->
+      <div *ngIf="game.thoughts" class="mb-4">
+        <h2 class="flex items-center gap-2 text-lg font-bold">
+          <fa-icon class="text-accent" [icon]="faCommentDots"></fa-icon>
+          Personal Thoughts
+        </h2>
+        <p class="m-0 whitespace-pre-line">{{ game.thoughts }}</p>
+      </div>
+
       <!-- WEBSITE -->
       <div *ngIf="game.website" class="mb-3 w-full">
         <a class="btn btn-link" href="{{ game.website }}" target="_blank">

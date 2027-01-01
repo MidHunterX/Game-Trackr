@@ -14,5 +14,6 @@ export interface GameItemInterface {
   keywords: string[];
   img: string;
   playtime?: number;
+  thoughts?: string;
   rating: number;
 }
